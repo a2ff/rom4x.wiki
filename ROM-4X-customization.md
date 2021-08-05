@@ -5,6 +5,12 @@ https://github.com/mgcaret/rom4x provides patched ROM 4 for IIc and ROM 5 for II
 
 ## ROM 4X boot message customization
 
+`rom4x/B1_E000_rom4x.s` line 154
+```
+          .byte $07,$5f,"By M.G."
+msg2:     .byte $07,$db,"ROM 4X 10/01/18"
+```
+
 
 ## Compiling ROM 4X
 
