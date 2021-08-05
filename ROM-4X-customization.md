@@ -2,6 +2,11 @@
 
 https://github.com/mgcaret/rom4x provides patched ROM 4 for IIc and ROM 5 for IIc+ with improved support for resident ramdisk and a menu-driven solution for booting from an external 5"¼ drive, although this will suffer the same limitations as the original ROM 255 PR#7 regarding hardcoded software.
 
+MG says that ProDOS should boot successfully.
+This includes the [Total Replay](https://archive.org/details/TotalReplay) collection as that is a ProDOS image that can be mounted by a CFFA3000, a Floppy Emu, etc.
+
+We shall be testing DOS 3.2 and DOS 3.3 during A2FF 2021 !!!
+
 
 ## ROM 4X boot message customization
 
@@ -87,6 +92,13 @@ More details at http://www.apple2faq.com/knowledgebase/apple-iic-rom-upgrade/.
 
 *To be confirmed, the procedure seems to be the same for all revisions of the IIc motherboard.*
 
+
+## Using ROM 4X
+
+The regular forced cold start is Open Apple - Control - Reset.
+With ROM 4x, Closed Apple - Control - Reset, with Closed Apple held after releasing Reset, will bring up a boot menu, whose option 7 will boot an external 5¼" drive.
+
+Details in https://github.com/a2ff/rom4x/blob/master/rom4x/README.md
 
 ## References
 - Chapter 5 *Video Display Output* figure 5-5 *Map of 40-column text display* page 107 of the [Apple IIc Technical Reference Manual](https://www.apple.asimov.net/documentation/hardware/machines/Apple%20IIc%20Technical%20Reference%20Manual.pdf) March 1987, ISBN 0-201-17752-8 also available at [archive.org](https://archive.org/details/Apple_IIc_Technical_Reference_Manual), or just about any revision of the II, IIe, IIc Reference Manuals
