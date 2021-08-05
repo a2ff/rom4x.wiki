@@ -14,23 +14,26 @@ Revisions are, in chronological order, 255, 0, 3, 4, 5.
 
 ## The IIc drive switcher board
 
-A full hardware solution for booting from an external 5"¼ drive, most useful when the external drive is actually a FloppyEmu, is the FloppyEmu switcher from https://www.bigmessowires.com/switcher/, a more practical solution than dismantling your IIc and plugging the FloppyEmu ribbon cable directly in lieu of the internal drive.
+A full hardware solution for booting from an external 5"¼ drive, most useful when the external drive is actually a Floppy Emu, is the **Internal/External Drive Switcher for Apple IIc** from https://www.bigmessowires.com/switcher/
+
+With just a small cable dangling from the back of the IIc, the [Drive Switcher](https://www.bigmessowires.com/switcher/) is a more elegant solution than leaving your IIc open and plugging the Floppy Emu ribbon cable directly in lieu of the internal drive (although the IIc would be better than the Laser 128 that has the floppy drive ribbon cable soldered to the motherboard).
 Plus, you get to keep the physical internal drive, as Slot 6 Drive 2, so that you can copy disk images to real diskettes.
 
-FloppyEmu can also emulate a SmartPort hard disk or 3"5 UniDisk but this is not supported on a ROM 255 IIc.
+There are 2 revisions of the Switcher external board:
+- the original one, visible on the first picture at the top of https://www.bigmessowires.com/switcher/, had only a single switch for swapping the internal and external drives, or restoring stock operation.
+- the newer revision has a second switch for a dual external drives mode, for use with Floppy Emu Model C.
+
+## Other methods for booting a IIc
+
+Floppy Emu can also emulate a SmartPort hard disk or 3"5 UniDisk but this is not supported on a ROM 255 IIc.
 Combinations at https://www.bigmessowires.com/floppy-emu/#compatibility.
 
+https://github.com/mgcaret/rom4x provides patched ROM 4 for IIc and ROM 5 for IIc+ with improved support for resident ramdisk and a menu-driven solution for booting from an external 5"¼ drive, although this will suffer the same limitations as the original ROM 255 `PR#7` regarding hardcoded software.
 
-
-## Upgrading the IIc ROM
+### Upgrading the IIc ROM
 
 The motherboard had mask ROMs but was designed with EPROM compatibility in mind thanks to some PCB traces that can be cut or bridged with solder blobs.
 https://www.bigmessowires.com/2015/05/29/apple-iic-rom-upgrade/ explains how to burn and install your own EPROM.
-
-https://github.com/mgcaret/rom4x provides patched ROM 4 for IIc and ROM 5 for IIc+ with improved support for resident ramdisk 
-
-The IIc+ 
-
 
 ## References
 - https://comp.sys.apple2.narkive.com/T5lckfnp/apple-iic-models-and-rom-numbers
