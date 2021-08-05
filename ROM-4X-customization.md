@@ -33,4 +33,8 @@ The motherboard had mask ROMs but was designed with EPROM compatibility in mind 
 
 https://www.bigmessowires.com/2015/05/29/apple-iic-rom-upgrade/ explains how to burn and install your own EPROM: cut `W1` and bridge `W2`.
 
+More details at http://www.apple2faq.com/knowledgebase/apple-iic-rom-upgrade/.
+
+*To be confirmed, the procedure seems to be the same for all revisions of the IIc motherboard.*
+
 ../..
