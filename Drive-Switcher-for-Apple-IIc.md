@@ -1,4 +1,4 @@
-# BMOW Internal/External Drive Switcher for Apple IIc
+# Internal/External Drive Switcher for Apple IIc
 
 ## Apple IIc revisions
 
