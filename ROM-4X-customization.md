@@ -2,10 +2,9 @@
 
 https://github.com/mgcaret/rom4x provides patched ROM 4 for IIc and ROM 5 for IIc+ with improved support for resident ramdisk and a menu-driven solution for booting from an external 5"¼ drive, although this will suffer the same limitations as the original ROM 255 PR#7 regarding hardcoded software.
 
-MG says that ProDOS should boot successfully.
-This includes the [Total Replay](https://archive.org/details/TotalReplay) collection as that is a ProDOS image that can be mounted by a CFFA3000, a Floppy Emu, etc.
-
-We shall be testing DOS 3.2 and DOS 3.3 during A2FF 2021 !!!
+To be tested at A2FF 2021:
+- MG says that ProDOS should boot successfully, wording suggesting that DOS 3.3 would not work.
+- ProDOS hard disk images such as the [Total Replay](https://archive.org/details/TotalReplay) collection should be emulated as a SmartPort drive by a CFFA3000, a Floppy Emu, etc., and should autoboot on any IIc except ROM 255.
 
 
 ## ROM 4X boot message customization
