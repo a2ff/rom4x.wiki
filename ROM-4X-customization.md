@@ -43,4 +43,10 @@ More details at http://www.apple2faq.com/knowledgebase/apple-iic-rom-upgrade/.
 
 *To be confirmed, the procedure seems to be the same for all revisions of the IIc motherboard.*
 
+
+## References
+- Chapter 5 *Video Display Output* figure 5-5 *Map of 40-column text display* page 107 of the [Apple IIc Technical Reference Manual](https://www.apple.asimov.net/documentation/hardware/machines/Apple%20IIc%20Technical%20Reference%20Manual.pdf) March 1987, ISBN 0-201-17752-8 also available at [archive.org](https://archive.org/details/Apple_IIc_Technical_Reference_Manual), or just about any revision of the II, IIe, IIc Reference Manuals
+- Equivalently, Gary Little's [Inside the Apple IIc](https://archive.org/details/Inside_the_Apple_IIc_1985_Brady_Communications) 
+- Or 
+
 ../..
